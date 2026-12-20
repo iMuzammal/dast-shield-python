@@ -16,3 +16,4 @@
 4. Open **Hostinger hPanel → Domains → `universityprojects.site` → DNS / Nameservers**.
 5. Update/Add that `A` / `CNAME` record and click **Save**.
 6. Return to Vercel -> click **Refresh** — within 2–5 minutes, Vercel automatically issues a free **HTTPS SSL Certificate** and your Python DAST Shield is LIVE on `https://universityprojects.site`!
+
